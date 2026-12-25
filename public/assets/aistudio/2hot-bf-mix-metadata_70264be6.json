@@ -1,0 +1,55 @@
+{
+  "version": "2.2.4",
+  "songName": "2Hot (BF Mix)",
+  "artist": "RixFX",
+  "charter": "LeGooey",
+  "divisions": 96,
+  "looped": false,
+  "offsets": {
+    "instrumental": 0,
+    "altInstrumentals": {    },
+    "vocals": {    },
+    "altVocals": {    }
+  },
+  "playData": {
+    "songVariations": [    ],
+    "difficulties": [
+      "hard"
+    ],
+    "characters": {
+      "player": "bf-hot",
+      "girlfriend": "gf-2hot",
+      "opponent": "darnell-2hot",
+      "instrumental": "",
+      "altInstrumentals": [      ],
+      "opponentVocals": [],
+      "playerVocals": []
+    },
+    "stage": "phillyStreetsErectBF",
+    "noteStyle": "funkin",
+    "ratings": {
+      "easy": 0,
+      "hard": 9,
+      "normal": 0
+    },
+    "previewStart": 0,
+    "previewEnd": 0
+  },
+  "generatedBy": "Friday Night Funkin' - v0.5.3",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 182,
+      "n": 4,
+      "d": 4,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

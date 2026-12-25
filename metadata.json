@@ -1,0 +1,6 @@
+{
+  "name": "Blammed Erect - FNF Rhythm",
+  "description": "Juego de ritmo estilo Friday Night Funkin' con Blammed Erect, las 3 pistas de voz sincronizadas en OGG y todas las animaciones reales de Boyfriend desde su sprite sheet y XML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
